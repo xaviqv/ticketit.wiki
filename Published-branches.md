@@ -2,7 +2,7 @@ This page contains a list of the features we've already published in our fork an
 
 ## Bug corrections
 ### Always notify user
-* Branch: 0.2-auto
+* Branch: 0.2-notif
 * Pull request: [#311](https://github.com/thekordy/ticketit/pull/311)
 * Pending on 2017-03-08: Nothing
 * **Old behaviour**: When an admin edits a ticket which assigned agent is different, comment or status notification is going to be send to the agent only.
