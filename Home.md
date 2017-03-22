@@ -18,7 +18,7 @@ In my company we're working on switching from an old PHP based ticketing system 
 
 **In the case of very customized code** that we decide that it's not suitable to the original project, we expect to only avoid publishing a pull request to [thekordy/ticketit](https://github.com/thekordy/ticketit).
 
-Both for basic, advanced and specific features we consider, we will keep up to date a branch called **0.2-plus-dev**. It will contain the new features we publish all together.
+Both for basic, advanced and specific features we consider, we will keep up to date a branch called **0.2-plus-dev (doesn't exist yet)**. It will contain the new features we publish all together.
 
 ## Published code updates
-To read information about the new features we will be publishing in our fork, please go to the [Publised branches page](https://github.com/xaviqv/ticketit/wiki/Published-branches).
+To read information about the features we have uploaded in our fork, please go to the [Published branches page](https://github.com/xaviqv/ticketit/wiki/Published-branches).
