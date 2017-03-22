@@ -3,8 +3,8 @@ Welcome to the xaviqv/ticketit wiki!
 This is actually a fork from [thekordy/ticketit](https://github.com/thekordy/ticketit), a wonderful ticketing system based on Laravel 5.1+. It's meant to continue beeing as a fork of the original project and a repository both the features that we've already requested to include in the original project and other extra ones that may not be included in there in the future.
 
 ## About publishing new Issues
-Please, register in this fork issues list only the ones related to specific functionalities detailed in my [Publised branches page](https://github.com/xaviqv/ticketit/wiki/Published-branches).
-For all issues regarding to the Ticketit general functionality, please publish them on the [original repository issues page](https://github.com/thekordy/ticketit/issues).
+Please, register in this fork issues list only the ones related to specific functionalities detailed in my [Published branches page](https://github.com/xaviqv/ticketit/wiki/Published-branches).
+For everything else, meaning anything regarding the Ticketit functionality, please publish them on the [original repository issues page](https://github.com/thekordy/ticketit/issues).
 
 ## Our code enhancements publication steps
 In my company we're working on switching from an old PHP based ticketing system to [thekordy/ticketit](https://github.com/thekordy/ticketit). We have planned many new features for it and want to contribute to the original project. Also we want to share the project as the way we're using it in our company, so we have foreseen two kinds of new **features for Ticketit**:
